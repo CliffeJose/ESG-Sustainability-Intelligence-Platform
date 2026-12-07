@@ -1,0 +1,21 @@
+
+services:
+  esg-app:
+    build: .
+    container_name: esg-intelligence
+    ports:
+      - "10000:10000"
+    environment:
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-openai/gpt-oss-120b}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-all-MiniLM-L6-v2}
+      ENABLE_SEMANTIC: ${ENABLE_SEMANTIC:-true}
+      STORAGE_DIR: /app/storage
+      HF_HOME: /app/storage/huggingface
+      ESG_SKIP_DOTENV: "1"
+    volumes:
+      - esg_storage:/app/storage
+    restart: unless-stopped
+
+volumes:
+  esg_storage:
