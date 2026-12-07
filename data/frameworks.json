@@ -1,0 +1,301 @@
+{
+  "note": "Simplified, configurable mapping for demonstration. Verify thresholds/applicability against the current regulation text.",
+  "frameworks": [
+    {
+      "id": "BRSR",
+      "name": "SEBI BRSR (Business Responsibility & Sustainability Reporting)",
+      "applicability": {
+        "countries": [
+          "IN"
+        ],
+        "requires_listed": true
+      },
+      "requirements": [
+        {
+          "id": "BRSR-P6-E7",
+          "topic": "Scope 1 & 2 emissions",
+          "metric_keys": [
+            "scope1_emissions",
+            "scope2_emissions"
+          ],
+          "materiality_topic": "climate",
+          "mandatory": true,
+          "materiality_gated": false
+        },
+        {
+          "id": "BRSR-P6-E1",
+          "topic": "Energy consumption",
+          "metric_keys": [
+            "total_energy_consumption",
+            "electricity_consumption"
+          ],
+          "materiality_topic": "energy",
+          "mandatory": true,
+          "materiality_gated": false
+        },
+        {
+          "id": "BRSR-P6-E3",
+          "topic": "Water withdrawal/consumption",
+          "metric_keys": [
+            "water_consumption"
+          ],
+          "materiality_topic": "water",
+          "mandatory": true,
+          "materiality_gated": false
+        },
+        {
+          "id": "BRSR-P6-E9",
+          "topic": "Waste generated",
+          "metric_keys": [
+            "waste_generated"
+          ],
+          "materiality_topic": "waste",
+          "mandatory": true,
+          "materiality_gated": false
+        },
+        {
+          "id": "BRSR-P3-E1",
+          "topic": "Employee headcount",
+          "metric_keys": [
+            "employees_total"
+          ],
+          "materiality_topic": "workforce",
+          "mandatory": true,
+          "materiality_gated": false
+        },
+        {
+          "id": "BRSR-P5-DIV",
+          "topic": "Gender diversity",
+          "metric_keys": [
+            "women_employees_pct"
+          ],
+          "materiality_topic": "diversity",
+          "mandatory": true,
+          "materiality_gated": false
+        },
+        {
+          "id": "BRSR-P8-CSR",
+          "topic": "CSR expenditure",
+          "metric_keys": [
+            "csr_spend"
+          ],
+          "materiality_topic": "community",
+          "mandatory": true,
+          "materiality_gated": false
+        },
+        {
+          "id": "BRSR-P1-BOARD",
+          "topic": "Board independence (min. one-third independent, simplified)",
+          "metric_keys": [
+            "independent_directors_pct"
+          ],
+          "materiality_topic": "governance",
+          "mandatory": true,
+          "materiality_gated": false,
+          "rule": {
+            "metric": "independent_directors_pct",
+            "op": ">=",
+            "value": 33.3,
+            "basis": "SEBI LODR Reg 17(1) (simplified)"
+          }
+        },
+        {
+          "id": "BRSR-P5-WD",
+          "topic": "At least one woman director",
+          "metric_keys": [
+            "women_directors"
+          ],
+          "materiality_topic": "governance",
+          "mandatory": true,
+          "materiality_gated": false,
+          "rule": {
+            "metric": "women_directors",
+            "op": ">=",
+            "value": 1,
+            "basis": "Companies Act 2013 s.149 (listed cos.)"
+          }
+        },
+        {
+          "id": "BRSR-P9-PRIV",
+          "topic": "Data privacy complaints",
+          "metric_keys": [
+            "data_privacy_complaints"
+          ],
+          "materiality_topic": "privacy",
+          "mandatory": true,
+          "materiality_gated": false
+        }
+      ]
+    },
+    {
+      "id": "GRI",
+      "name": "GRI Standards",
+      "applicability": {
+        "voluntary": true
+      },
+      "requirements": [
+        {
+          "id": "GRI-305-1",
+          "topic": "Direct (Scope 1) GHG emissions",
+          "metric_keys": [
+            "scope1_emissions"
+          ],
+          "materiality_topic": "climate",
+          "mandatory": false,
+          "materiality_gated": true
+        },
+        {
+          "id": "GRI-305-2",
+          "topic": "Energy indirect (Scope 2) GHG emissions",
+          "metric_keys": [
+            "scope2_emissions"
+          ],
+          "materiality_topic": "climate",
+          "mandatory": false,
+          "materiality_gated": true
+        },
+        {
+          "id": "GRI-305-3",
+          "topic": "Other indirect (Scope 3) GHG emissions",
+          "metric_keys": [
+            "scope3_emissions"
+          ],
+          "materiality_topic": "climate",
+          "mandatory": false,
+          "materiality_gated": true
+        },
+        {
+          "id": "GRI-302-1",
+          "topic": "Energy consumption within the organization",
+          "metric_keys": [
+            "total_energy_consumption"
+          ],
+          "materiality_topic": "energy",
+          "mandatory": false,
+          "materiality_gated": true
+        },
+        {
+          "id": "GRI-303-5",
+          "topic": "Water consumption",
+          "metric_keys": [
+            "water_consumption"
+          ],
+          "materiality_topic": "water",
+          "mandatory": false,
+          "materiality_gated": true
+        },
+        {
+          "id": "GRI-306-3",
+          "topic": "Waste generated",
+          "metric_keys": [
+            "waste_generated"
+          ],
+          "materiality_topic": "waste",
+          "mandatory": false,
+          "materiality_gated": true
+        },
+        {
+          "id": "GRI-405-1",
+          "topic": "Diversity of governance bodies and employees",
+          "metric_keys": [
+            "women_employees_pct"
+          ],
+          "materiality_topic": "diversity",
+          "mandatory": false,
+          "materiality_gated": true
+        }
+      ]
+    },
+    {
+      "id": "IFRS S1/S2",
+      "name": "IFRS S1 / S2",
+      "applicability": {
+        "voluntary": true
+      },
+      "requirements": [
+        {
+          "id": "IFRS-S2-29a",
+          "topic": "Absolute gross Scope 1, 2 and 3 GHG emissions",
+          "metric_keys": [
+            "scope1_emissions",
+            "scope2_emissions",
+            "scope3_emissions"
+          ],
+          "materiality_topic": "climate",
+          "mandatory": false,
+          "materiality_gated": true
+        }
+      ]
+    },
+    {
+      "id": "ESRS",
+      "name": "ESRS (CSRD)",
+      "applicability": {
+        "requires_flag": "csrd_in_scope"
+      },
+      "requirements": [
+        {
+          "id": "ESRS-E1-6",
+          "topic": "Gross Scopes 1, 2, 3 GHG emissions",
+          "metric_keys": [
+            "scope1_emissions",
+            "scope2_emissions",
+            "scope3_emissions"
+          ],
+          "materiality_topic": "climate",
+          "mandatory": true,
+          "materiality_gated": true
+        },
+        {
+          "id": "ESRS-E1-5",
+          "topic": "Energy consumption and mix",
+          "metric_keys": [
+            "total_energy_consumption"
+          ],
+          "materiality_topic": "energy",
+          "mandatory": true,
+          "materiality_gated": true
+        },
+        {
+          "id": "ESRS-S1-6",
+          "topic": "Characteristics of employees",
+          "metric_keys": [
+            "employees_total"
+          ],
+          "materiality_topic": "workforce",
+          "mandatory": true,
+          "materiality_gated": true
+        }
+      ]
+    },
+    {
+      "id": "GHG Protocol",
+      "name": "GHG Protocol Corporate Standard",
+      "applicability": {
+        "voluntary": true
+      },
+      "requirements": [
+        {
+          "id": "GHGP-S1",
+          "topic": "Scope 1 inventory",
+          "metric_keys": [
+            "scope1_emissions"
+          ],
+          "materiality_topic": "climate",
+          "mandatory": false,
+          "materiality_gated": true
+        },
+        {
+          "id": "GHGP-S2",
+          "topic": "Scope 2 inventory",
+          "metric_keys": [
+            "scope2_emissions"
+          ],
+          "materiality_topic": "climate",
+          "mandatory": false,
+          "materiality_gated": true
+        }
+      ]
+    }
+  ]
+}

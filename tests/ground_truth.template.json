@@ -1,0 +1,10 @@
+{
+  "_instructions": "Fill with values you verified by hand in the source PDF, then POST to /evaluate together with document_ids. Remove this key.",
+  "metrics": [
+    {"key": "attrition_rate", "value": 0, "unit": "%", "period": "FY2025"}
+  ],
+  "questions": [
+    {"question": "What is the employee attrition rate?", "answerable": true, "expected_contains": ["<number as printed in report>"], "expected_pages": [56]},
+    {"question": "What was Infosys's revenue from moon mining in 2024?", "answerable": false}
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "version": "EF-SET-2026.1",
+  "note": "Default factors are widely used published values but MUST be verified against the current official publication (DEFRA/IPCC/CEA/EPA) before regulatory use. Override via data/emission_factors.json or the request's emission_factors field.",
+  "factors": [
+    {
+      "id": "EF-DIESEL-L",
+      "name": "diesel",
+      "category": "fuel",
+      "scope": 1,
+      "unit": "L",
+      "kgco2e_per_unit": 2.68,
+      "source": "GHG Protocol / DEFRA-style stationary & mobile combustion (approx.)",
+      "version": "2024",
+      "verified": false
+    },
+    {
+      "id": "EF-PETROL-L",
+      "name": "petrol",
+      "category": "fuel",
+      "scope": 1,
+      "unit": "L",
+      "kgco2e_per_unit": 2.31,
+      "source": "GHG Protocol / DEFRA-style (approx.)",
+      "version": "2024",
+      "verified": false
+    },
+    {
+      "id": "EF-NATGAS-M3",
+      "name": "natural gas",
+      "category": "fuel",
+      "scope": 1,
+      "unit": "m3",
+      "kgco2e_per_unit": 2.02,
+      "source": "GHG Protocol / DEFRA-style (approx.)",
+      "version": "2024",
+      "verified": false
+    },
+    {
+      "id": "EF-LPG-KG",
+      "name": "lpg",
+      "category": "fuel",
+      "scope": 1,
+      "unit": "kg",
+      "kgco2e_per_unit": 2.98,
+      "source": "IPCC 2006 default (approx.)",
+      "version": "2006",
+      "verified": false
+    },
+    {
+      "id": "EF-COAL-KG",
+      "name": "coal",
+      "category": "fuel",
+      "scope": 1,
+      "unit": "kg",
+      "kgco2e_per_unit": 2.4,
+      "source": "IPCC 2006 default (approx.)",
+      "version": "2006",
+      "verified": false
+    },
+    {
+      "id": "EF-GRID-IN",
+      "name": "grid electricity IN",
+      "category": "electricity",
+      "scope": 2,
+      "country": "IN",
+      "unit": "kWh",
+      "kgco2e_per_unit": 0.716,
+      "source": "CEA CO2 Baseline Database for the Indian Power Sector (FY2022-23 weighted avg)",
+      "version": "CEA v19",
+      "verified": false
+    },
+    {
+      "id": "EF-GRID-GB",
+      "name": "grid electricity GB",
+      "category": "electricity",
+      "scope": 2,
+      "country": "GB",
+      "unit": "kWh",
+      "kgco2e_per_unit": 0.207,
+      "source": "DEFRA UK GHG conversion factors (approx.)",
+      "version": "2024",
+      "verified": false
+    },
+    {
+      "id": "EF-GRID-US",
+      "name": "grid electricity US",
+      "category": "electricity",
+      "scope": 2,
+      "country": "US",
+      "unit": "kWh",
+      "kgco2e_per_unit": 0.37,
+      "source": "US EPA eGRID national avg (approx.)",
+      "version": "2022",
+      "verified": false
+    },
+    {
+      "id": "EF-AIR-PKM",
+      "name": "air travel",
+      "category": "scope3",
+      "scope": 3,
+      "unit": "pkm",
+      "kgco2e_per_unit": 0.15,
+      "source": "DEFRA business travel avg (approx.)",
+      "version": "2024",
+      "verified": false
+    },
+    {
+      "id": "EF-ROAD-FREIGHT-TKM",
+      "name": "road freight",
+      "category": "scope3",
+      "scope": 3,
+      "unit": "tkm",
+      "kgco2e_per_unit": 0.11,
+      "source": "DEFRA freight (approx.)",
+      "version": "2024",
+      "verified": false
+    }
+  ]
+}

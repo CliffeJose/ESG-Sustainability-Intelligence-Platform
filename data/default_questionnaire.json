@@ -1,0 +1,122 @@
+[
+  {
+    "id": "Q001",
+    "question": "What are the company's Scope 1 GHG emissions?",
+    "category": "E",
+    "framework_ref": "BRSR P6 E7 / GRI 305-1"
+  },
+  {
+    "id": "Q002",
+    "question": "What are the company's Scope 2 GHG emissions?",
+    "category": "E",
+    "framework_ref": "BRSR P6 E7 / GRI 305-2"
+  },
+  {
+    "id": "Q003",
+    "question": "What are the company's Scope 3 GHG emissions?",
+    "category": "E",
+    "framework_ref": "GRI 305-3"
+  },
+  {
+    "id": "Q004",
+    "question": "What is the total energy consumption?",
+    "category": "E",
+    "framework_ref": "BRSR P6 E1 / GRI 302-1"
+  },
+  {
+    "id": "Q005",
+    "question": "What is the total electricity consumption?",
+    "category": "E",
+    "framework_ref": "BRSR P6 E1"
+  },
+  {
+    "id": "Q006",
+    "question": "What share of energy or electricity comes from renewable sources?",
+    "category": "E",
+    "framework_ref": "BRSR P6 E1"
+  },
+  {
+    "id": "Q007",
+    "question": "What is the total water consumption or withdrawal?",
+    "category": "E",
+    "framework_ref": "BRSR P6 E3 / GRI 303"
+  },
+  {
+    "id": "Q008",
+    "question": "How much total waste was generated?",
+    "category": "E",
+    "framework_ref": "BRSR P6 E9 / GRI 306"
+  },
+  {
+    "id": "Q009",
+    "question": "What are the company's sustainability goals, net-zero or emission reduction targets?",
+    "category": "E",
+    "framework_ref": "IFRS S2 33-36 / ESRS E1-4"
+  },
+  {
+    "id": "Q010",
+    "question": "What is the total number of employees?",
+    "category": "S",
+    "framework_ref": "BRSR P3 E1 / GRI 2-7"
+  },
+  {
+    "id": "Q011",
+    "question": "What percentage of employees are women?",
+    "category": "S",
+    "framework_ref": "BRSR P5 / GRI 405-1"
+  },
+  {
+    "id": "Q012",
+    "question": "What is the employee attrition rate?",
+    "category": "S",
+    "framework_ref": "GRI 401-1"
+  },
+  {
+    "id": "Q013",
+    "question": "How much did the company spend on CSR?",
+    "category": "S",
+    "framework_ref": "BRSR P8 / Companies Act s.135"
+  },
+  {
+    "id": "Q014",
+    "question": "What employee health and safety measures or training programmes are described?",
+    "category": "S",
+    "framework_ref": "BRSR P3 / GRI 403"
+  },
+  {
+    "id": "Q015",
+    "question": "What percentage of the board are independent directors?",
+    "category": "G",
+    "framework_ref": "BRSR P1 / SEBI LODR"
+  },
+  {
+    "id": "Q016",
+    "question": "How many women directors are on the board?",
+    "category": "G",
+    "framework_ref": "BRSR P5 / Companies Act s.149"
+  },
+  {
+    "id": "Q017",
+    "question": "What is the size of the board of directors?",
+    "category": "G",
+    "framework_ref": "GRI 2-9"
+  },
+  {
+    "id": "Q018",
+    "question": "How many data privacy complaints or breaches were reported?",
+    "category": "G",
+    "framework_ref": "BRSR P9 / GRI 418-1"
+  },
+  {
+    "id": "Q019",
+    "question": "How does the board oversee ESG or sustainability matters?",
+    "category": "G",
+    "framework_ref": "GRI 2-12 / IFRS S1 27"
+  },
+  {
+    "id": "Q020",
+    "question": "What policies exist on ethics, anti-corruption or code of conduct?",
+    "category": "G",
+    "framework_ref": "BRSR P1 / GRI 205"
+  }
+]
