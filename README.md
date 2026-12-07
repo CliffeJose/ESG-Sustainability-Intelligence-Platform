@@ -2,7 +2,7 @@
 
 ## Live Demo
 
-[(https://esg-sustainability-intelligence-platform-dzxp.onrender.com/)](YOUR_RENDER_URL)
+[https://esg-sustainability-intelligence-platform-dzxp.onrender.com](YOUR_RENDER_URL)
 
 Full-stack multi-agent ESG intelligence platform built with **FastAPI**, **PyMuPDF**, **SentenceTransformers (`all-MiniLM-L6-v2`)**, **FAISS**, **Groq (`openai/gpt-oss-120b`)**, and a **React + Vite + TypeScript + Tailwind CSS** dashboard.
 
