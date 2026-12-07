@@ -39,6 +39,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 # Copy backend and data
 COPY app/ ./app/
 COPY data/ ./data/
+COPY tests/ ./tests/
 
 # Copy frontend production build
 COPY --from=frontend-builder /frontend/dist /usr/share/nginx/html
