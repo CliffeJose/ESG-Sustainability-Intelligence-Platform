@@ -1,5 +1,9 @@
 # ESG Sustainability Intelligence Platform
 
+## Live Demo
+
+[Click here to view the deployed ESG Intelligence Platform](YOUR_RENDER_URL)
+
 Full-stack multi-agent ESG intelligence platform built with **FastAPI**, **PyMuPDF**, **SentenceTransformers (`all-MiniLM-L6-v2`)**, **FAISS**, **Groq (`openai/gpt-oss-120b`)**, and a **React + Vite + TypeScript + Tailwind CSS** dashboard.
 
 ## Architecture (12 Registered Agents)
